@@ -2,153 +2,183 @@
  {
   "no": 1,
   "kan": "市税",
-  "amount": 7800000,
-  "prev": 7650000,
-  "group": "市税",
-  "isSample": true
+  "amount": 426320009,
+  "prev": 403458594,
+  "group": "市税"
  },
  {
   "no": 2,
   "kan": "地方譲与税",
-  "amount": 280000,
-  "prev": 270000,
-  "group": "譲与税・各種交付金",
-  "isSample": true
+  "amount": 6700000,
+  "prev": 7036000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 3,
   "kan": "利子割交付金",
-  "amount": 10000,
-  "prev": 8000,
-  "group": "譲与税・各種交付金",
-  "isSample": true
+  "amount": 584000,
+  "prev": 89000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 4,
   "kan": "配当割交付金",
-  "amount": 30000,
-  "prev": 25000,
-  "group": "譲与税・各種交付金",
-  "isSample": true
+  "amount": 1666000,
+  "prev": 1442000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 5,
   "kan": "株式等譲渡所得割交付金",
-  "amount": 30000,
-  "prev": 22000,
-  "group": "譲与税・各種交付金",
-  "isSample": true
+  "amount": 1662000,
+  "prev": 568000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 6,
-  "kan": "法人事業税交付金",
-  "amount": 120000,
-  "prev": 115000,
-  "group": "譲与税・各種交付金",
-  "isSample": true
+  "kan": "分離課税所得割交付金",
+  "amount": 266000,
+  "prev": 266000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 7,
-  "kan": "地方消費税交付金",
-  "amount": 1250000,
-  "prev": 1200000,
-  "group": "地方消費税交付金",
-  "isSample": true
+  "kan": "法人事業税交付金",
+  "amount": 6241000,
+  "prev": 5903000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 8,
-  "kan": "地方特例交付金",
-  "amount": 80000,
-  "prev": 60000,
-  "group": "譲与税・各種交付金",
-  "isSample": true
+  "kan": "地方消費税交付金",
+  "amount": 49591000,
+  "prev": 46095000,
+  "group": "地方消費税交付金"
  },
  {
   "no": 9,
-  "kan": "地方交付税",
-  "amount": 5800000,
-  "prev": 5600000,
-  "group": "地方交付税",
-  "isSample": true
+  "kan": "ゴルフ場利用税交付金",
+  "amount": 33000,
+  "prev": 34000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 10,
-  "kan": "分担金及び負担金",
-  "amount": 150000,
-  "prev": 140000,
-  "group": "その他の収入",
-  "isSample": true
+  "kan": "環境性能割交付金",
+  "amount": 2000,
+  "prev": 996000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 11,
-  "kan": "使用料及び手数料",
-  "amount": 420000,
-  "prev": 410000,
-  "group": "その他の収入",
-  "isSample": true
+  "kan": "軽油引取税交付金",
+  "amount": 2587000,
+  "prev": 5099000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 12,
-  "kan": "国庫支出金",
-  "amount": 6200000,
-  "prev": 5900000,
-  "group": "国庫支出金",
-  "isSample": true
+  "kan": "国有提供施設等所在市助成交付金",
+  "amount": 57000,
+  "prev": 56000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 13,
-  "kan": "県支出金",
-  "amount": 1800000,
-  "prev": 1700000,
-  "group": "県支出金",
-  "isSample": true
+  "kan": "地方特例交付金",
+  "amount": 5053000,
+  "prev": 1810000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 14,
-  "kan": "財産収入",
-  "amount": 120000,
-  "prev": 110000,
-  "group": "その他の収入",
-  "isSample": true
+  "kan": "地方交付税",
+  "amount": 43500000,
+  "prev": 49500000,
+  "group": "地方交付税"
  },
  {
   "no": 15,
-  "kan": "寄附金",
-  "amount": 550000,
-  "prev": 520000,
-  "group": "その他の収入",
-  "isSample": true
+  "kan": "交通安全対策特別交付金",
+  "amount": 410000,
+  "prev": 410000,
+  "group": "譲与税・各種交付金"
  },
  {
   "no": 16,
-  "kan": "繰入金",
-  "amount": 2100000,
-  "prev": 1850000,
-  "group": "基金の取り崩しなど",
-  "isSample": true
+  "kan": "分担金及び負担金",
+  "amount": 5927412,
+  "prev": 8031011,
+  "group": "その他の収入"
  },
  {
   "no": 17,
-  "kan": "繰越金",
-  "amount": 300000,
-  "prev": 280000,
-  "group": "その他の収入",
-  "isSample": true
+  "kan": "使用料及び手数料",
+  "amount": 27822557,
+  "prev": 27829492,
+  "group": "その他の収入"
  },
  {
   "no": 18,
-  "kan": "諸収入",
-  "amount": 960000,
-  "prev": 940000,
-  "group": "その他の収入",
-  "isSample": true
+  "kan": "国庫支出金",
+  "amount": 229702922,
+  "prev": 221807370,
+  "group": "国庫支出金"
  },
  {
   "no": 19,
+  "kan": "県支出金",
+  "amount": 62697122,
+  "prev": 55501060,
+  "group": "県支出金"
+ },
+ {
+  "no": 20,
+  "kan": "財産収入",
+  "amount": 4617513,
+  "prev": 4518928,
+  "group": "その他の収入"
+ },
+ {
+  "no": 21,
+  "kan": "寄附金",
+  "amount": 4307015,
+  "prev": 3332898,
+  "group": "その他の収入"
+ },
+ {
+  "no": 22,
+  "kan": "繰入金",
+  "amount": 20902814,
+  "prev": 15786186,
+  "group": "基金の取り崩しなど"
+ },
+ {
+  "no": 23,
+  "kan": "繰越金",
+  "amount": 100000,
+  "prev": 100000,
+  "group": "その他の収入"
+ },
+ {
+  "no": 24,
+  "kan": "諸収入",
+  "amount": 177959303,
+  "prev": 198643127,
+  "group": "その他の収入"
+ },
+ {
+  "no": 25,
   "kan": "市債",
-  "amount": 2000000,
-  "prev": 1700000,
-  "group": "市債",
-  "isSample": true
+  "amount": 53102333,
+  "prev": 54517333,
+  "group": "市債"
+ },
+ {
+  "no": 26,
+  "kan": "自動車取得税交付金",
+  "amount": 0,
+  "prev": 1,
+  "group": "譲与税・各種交付金"
  }
 ]

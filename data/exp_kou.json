@@ -2,151 +2,251 @@
  {
   "kan": "議会費",
   "kou": "議会費",
-  "amount": 240000,
-  "isSample": true
+  "amount": 1876555
  },
  {
   "kan": "総務費",
   "kou": "総務管理費",
-  "amount": 2400000,
-  "isSample": true
+  "amount": 58446348
  },
  {
   "kan": "総務費",
   "kou": "徴税費",
-  "amount": 480000,
-  "isSample": true
+  "amount": 8408974
  },
  {
   "kan": "総務費",
   "kou": "戸籍住民基本台帳費",
-  "amount": 320000,
-  "isSample": true
+  "amount": 4924412
  },
  {
-  "kan": "民生費",
+  "kan": "総務費",
+  "kou": "選挙費",
+  "amount": 1322592
+ },
+ {
+  "kan": "総務費",
+  "kou": "統計調査費",
+  "amount": 303600
+ },
+ {
+  "kan": "総務費",
+  "kou": "人事委員会費",
+  "amount": 218339
+ },
+ {
+  "kan": "総務費",
+  "kou": "監査費",
+  "amount": 297157
+ },
+ {
+  "kan": "こども育成費",
+  "kou": "こども育成費",
+  "amount": 177730337
+ },
+ {
+  "kan": "保健福祉費",
   "kou": "社会福祉費",
-  "amount": 2600000,
-  "isSample": true
+  "amount": 24355400
  },
  {
-  "kan": "民生費",
-  "kou": "高齢福祉費",
-  "amount": 2500000,
-  "isSample": true
- },
- {
-  "kan": "民生費",
-  "kou": "児童福祉費",
-  "amount": 3300000,
-  "isSample": true
- },
- {
-  "kan": "民生費",
-  "kou": "生活保護費",
-  "amount": 1200000,
-  "isSample": true
- },
- {
-  "kan": "衛生費",
+  "kan": "保健福祉費",
   "kou": "保健衛生費",
-  "amount": 1800000,
-  "isSample": true
+  "amount": 24795693
  },
  {
-  "kan": "衛生費",
-  "kou": "清掃費",
-  "amount": 1600000,
-  "isSample": true
+  "kan": "保健福祉費",
+  "kou": "高齢福祉費",
+  "amount": 53894380
  },
  {
-  "kan": "労働費",
-  "kou": "労働費",
-  "amount": 80000,
-  "isSample": true
+  "kan": "保健福祉費",
+  "kou": "障がい福祉費",
+  "amount": 76607111
+ },
+ {
+  "kan": "保健福祉費",
+  "kou": "生活保護費",
+  "amount": 83799559
+ },
+ {
+  "kan": "保健福祉費",
+  "kou": "災害救助費",
+  "amount": 24737
+ },
+ {
+  "kan": "環境費",
+  "kou": "生活環境費",
+  "amount": 33952097
+ },
+ {
+  "kan": "環境費",
+  "kou": "上水道費",
+  "amount": 1777840
  },
  {
   "kan": "農林水産業費",
-  "kou": "農業費",
-  "amount": 540000,
-  "isSample": true
+  "kou": "農林業費",
+  "amount": 3036051
  },
  {
   "kan": "農林水産業費",
-  "kou": "林業費",
-  "amount": 180000,
-  "isSample": true
+  "kou": "農地費",
+  "amount": 1325150
  },
  {
-  "kan": "商工費",
+  "kan": "農林水産業費",
+  "kou": "水産業費",
+  "amount": 2970994
+ },
+ {
+  "kan": "農林水産業費",
+  "kou": "市場費",
+  "amount": 1881849
+ },
+ {
+  "kan": "農林水産業費",
+  "kou": "集落排水費",
+  "amount": 367763
+ },
+ {
+  "kan": "経済観光文化費",
   "kou": "商工費",
-  "amount": 1350000,
-  "isSample": true
+  "amount": 158081305
+ },
+ {
+  "kan": "経済観光文化費",
+  "kou": "観光費",
+  "amount": 3903402
+ },
+ {
+  "kan": "経済観光文化費",
+  "kou": "文化費",
+  "amount": 13161436
  },
  {
   "kan": "土木費",
-  "kou": "道路橋梁費",
-  "amount": 1450000,
-  "isSample": true
+  "kou": "土木管理費",
+  "amount": 685685
  },
  {
   "kan": "土木費",
-  "kou": "都市計画費",
-  "amount": 1570000,
-  "isSample": true
+  "kou": "道路橋りょう費",
+  "amount": 26839193
+ },
+ {
+  "kan": "土木費",
+  "kou": "河川水路費",
+  "amount": 2803289
  },
  {
   "kan": "土木費",
   "kou": "住宅費",
-  "amount": 280000,
-  "isSample": true
+  "amount": 23602681
+ },
+ {
+  "kan": "土木費",
+  "kou": "建築行政費",
+  "amount": 1191723
+ },
+ {
+  "kan": "都市計画費",
+  "kou": "都市計画管理費",
+  "amount": 4710302
+ },
+ {
+  "kan": "都市計画費",
+  "kou": "都市開発費",
+  "amount": 1051892
+ },
+ {
+  "kan": "都市計画費",
+  "kou": "街路橋りょう費",
+  "amount": 3615013
+ },
+ {
+  "kan": "都市計画費",
+  "kou": "公園費",
+  "amount": 13942724
+ },
+ {
+  "kan": "都市計画費",
+  "kou": "下水道費",
+  "amount": 20957203
+ },
+ {
+  "kan": "都市計画費",
+  "kou": "高速鉄道費",
+  "amount": 8045019
+ },
+ {
+  "kan": "港湾空港費",
+  "kou": "港湾空港管理費",
+  "amount": 4841864
+ },
+ {
+  "kan": "港湾空港費",
+  "kou": "港湾建設費",
+  "amount": 5293106
  },
  {
   "kan": "消防費",
   "kou": "消防費",
-  "amount": 950000,
-  "isSample": true
+  "amount": 20880466
  },
  {
   "kan": "教育費",
   "kou": "教育総務費",
-  "amount": 2100000,
-  "isSample": true
+  "amount": 31853896
  },
  {
   "kan": "教育費",
-  "kou": "小学校費",
-  "amount": 1150000,
-  "isSample": true
+  "kou": "小・中学校管理費",
+  "amount": 96175961
  },
  {
   "kan": "教育費",
-  "kou": "中学校費",
-  "amount": 780000,
-  "isSample": true
+  "kou": "小・中学校建設費",
+  "amount": 18972417
+ },
+ {
+  "kan": "教育費",
+  "kou": "高等学校費",
+  "amount": 4924629
+ },
+ {
+  "kan": "教育費",
+  "kou": "特別支援学校費",
+  "amount": 11433314
  },
  {
   "kan": "教育費",
   "kou": "社会教育費",
-  "amount": 770000,
-  "isSample": true
+  "amount": 2005272
  },
  {
   "kan": "災害復旧費",
-  "kou": "災害復旧費",
-  "amount": 10000,
-  "isSample": true
+  "kou": "農林水産施設災害復旧費",
+  "amount": 1000
+ },
+ {
+  "kan": "災害復旧費",
+  "kou": "市営住宅災害復旧費",
+  "amount": 4000
  },
  {
   "kan": "公債費",
   "kou": "公債費",
-  "amount": 2250000,
-  "isSample": true
+  "amount": 90155934
+ },
+ {
+  "kan": "諸支出金",
+  "kou": "土地開発基金費",
+  "amount": 61336
  },
  {
   "kan": "予備費",
   "kou": "予備費",
-  "amount": 100000,
-  "isSample": true
+  "amount": 300000
  }
 ]
